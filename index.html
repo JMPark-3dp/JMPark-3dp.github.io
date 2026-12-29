@@ -30,7 +30,7 @@
 <div class="dropdown-menu">
 <a onclick="navigateTo('publications', 'paper')">Papers</a>
 <a onclick="navigateTo('publications', 'patent')">Patents</a>
-</div>
+<a onclick="navigateTo('publications', 'transfer')">Technology Transfer</a></div>
 </div>
 <a class="nav-link" id="nav-project" onclick="navigateTo('project')">Project</a>
 <div class="nav-item-dropdown" onmouseout="this.classList.remove('open')" onmouseover="this.classList.add('open')">
@@ -432,30 +432,35 @@
 <div class="member-card">
 <div class="member-photo"><img alt="박하음 photo" src="images/박하음_image.jpg"/></div>
 <h4>박하음(Haeum Park)</h4>
-<div class="track">Ph. D. Course</div>
+<div class="track">Ph.D. students</div>
 <div class="email">hepark@kims.re.kr</div>
 </div>
 <div class="member-card">
 <div class="member-photo"><img alt="김연우 photo" src="images/김연우_image.jpg"/></div>
 <h4>김연우(Yeon Woo Kim)</h4>
-<div class="track">Ph. D. Course </div>
+<div class="track">Ph.D. students</div>
 <div class="email">yuenwkim@kims.re.kr</div>
 </div>
 <div class="member-card">
 <div class="member-photo"><img alt="이승연 photo" src="images/이승연_image.jpg"/></div>
 <h4>이승연(Seungyeon Lee)</h4>
-<div class="track">Post-Master Researcher</div>
+<div class="track">Researcher</div>
 <div class="email">syeon0203@kims.re.kr</div>
 </div>
 <div class="member-card">
 <div class="member-photo"><img alt="윤지상 photo" src="images/윤지상_image.jpg"/></div>
 <h4>윤지상(Ji Sang Yoon)</h4>
-<div class="track">Master course</div>
+<div class="track">Master students</div>
 <div class="email">jsy0609@kims.re.kr</div>
 </div>
 </div>
 </div>
-<div class="member-block alumni-block">
+<div class="member-block intern-block">
+<span class="member-subtitle">Intern</span>
+<div class="member-grid">
+<div class="member-card alumni-card"><h4>김수현</h4><div class="track">부산대학교</div></div>
+<div class="member-card alumni-card"><h4>정영균</h4><div class="track">부산대학교</div></div>
+</div></div><div class="member-block alumni-block">
 <span class="member-subtitle">Alumni</span>
 <div class="member-grid">
 <div class="member-card alumni-card">
@@ -505,7 +510,7 @@
 <div class="subpage-dropdown-menu">
 <button class="subpage-dropdown-option active" data-tab="paper" onclick="navigateTo('publications', 'paper')" type="button">Papers</button>
 <button class="subpage-dropdown-option" data-tab="patent" onclick="navigateTo('publications', 'patent')" type="button">Patents</button>
-</div>
+<button class="subpage-dropdown-option" data-tab="transfer" onclick="navigateTo('publications', 'transfer')" type="button">Technology Transfer</button></div>
 </div>
 </div>
 </div>
@@ -1034,7 +1039,7 @@
 </div>
 </li>
 </ul>
-</div>
+</div><div class="tab-panel" id="pub-transfer"><div class="member-subtitle" style="margin-bottom: 24px;">Technology Transfer</div><ul class="pub-list transfer-list"><li><span class="pub-num">2026</span><div class="pub-text"><div class="title">고출력-고효율 구동모터용 복잡형상 Fe-Co계 연자성 코어 적층제조 기술</div></div></li><li><span class="pub-num">2026</span><div class="pub-text"><div class="title">로봇 관절 및 신경말단계용 고성능 액추에이터 핵심부품 및 제조기술</div></div></li><li><span class="pub-num">2026</span><div class="pub-text"><div class="title">축방향 자속 모터용 구리 권선 부품 설계 및 적층제조 기술</div></div></li><li><span class="pub-num">2026</span><div class="pub-text"><div class="title">로봇 관절 및 신경말단계용 고성능 액추에이터 핵심부품 및 제조기술(현물출자)</div></div></li><li><span class="pub-num">2025</span><div class="pub-text"><div class="title">고효율 축방향 자속 모터용 복잡형상 Fe-6.5%Si 연자성 코어 적층제조 기술</div></div></li><li><span class="pub-num">2024</span><div class="pub-text"><div class="title">국부 변형거동 분석을 통한 적층제조 기반 기계적 물성 극대화 격자구조체 설계기술</div></div></li><li><span class="pub-num">2023</span><div class="pub-text"><div class="title">알루미늄 합금분말 3D프린팅 공정기술</div></div></li><li><span class="pub-num">2023</span><div class="pub-text"><div class="title">적층제조 기반 복잡형상 골프 아이언 헤드 설계 및 제조 기술</div></div></li><li><span class="pub-num">2022</span><div class="pub-text"><div class="title">금속 3D프린팅 기반 허니콤 씰 설계 및 제조 기술</div></div></li></ul></div>
 </div>
 </div>
 </div>
@@ -1079,7 +1084,12 @@
 <h3>Research Projects</h3>
 </div>
 <div class="project-group">
-<ol class="project-list">
+<ol class="project-list"><li class="project-item">
+<div class="project-period">2027.01 – 2028.06</div>
+<div class="project-content">
+<div class="project-topline"><span class="project-agency">국방기술진흥연구소 과제</span><span class="project-role">연구책임자</span></div>
+<div class="project-title">“Schiebel(오스트리아) 무인헬기 부품 수출 목적의 Al/Ti 소재 적용 적층제조 기반 오일탱크 및 오일리드 사업화”</div>
+</div></li>
 <li class="project-item">
 <div class="project-period">2025.05 – 2026.12</div>
 <div class="project-content">
@@ -1491,6 +1501,9 @@
 </div><div class="tab-panel" id="board-award">
 <div class="member-subtitle" style="margin-bottom: 24px;">Award</div>
 <div class="award-card-grid"><div class="award-card">
+<div class="award-card-body"><div class="award-date">2026.12.24</div><h3>Metals and Materials International<br/>굿리뷰어상</h3></div>
+<div class="award-thumb"><img alt="Metals and Materials International 굿리뷰어상 (2026)" src="수상실적/award_37_perview.png"/></div>
+</div><div class="award-card">
 <div class="award-card-body">
 <div class="award-date">2026.07.22</div>
 <h3>iHSM3학회 Best Poster Award</h3>
