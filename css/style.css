@@ -6271,3 +6271,55 @@ footer{
     line-height:1.5 !important;
   }
 }
+
+
+/* Technology Transfer list */
+.transfer-list .pub-num{
+  width: 56px;
+  font-size: 15px;
+}
+.transfer-list .pub-text .title{
+  margin-bottom: 0;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+@media (max-width:720px){
+  .transfer-list .pub-num{
+    width: 50px;
+    font-size: 15px;
+  }
+}
+
+
+/* Intern cards: match the Alumni card dimensions and typography */
+.member-block.intern-block .member-grid{
+  grid-template-columns:repeat(3, minmax(0, 1fr)) !important;
+}
+.member-block.intern-block .member-card.alumni-card{
+  min-height:120px !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+  text-align:center !important;
+  padding:24px 20px !important;
+}
+.member-block.intern-block .member-card.alumni-card h4{
+  display:block !important;
+  margin:0 0 8px !important;
+  color:var(--navy-900) !important;
+  font-size:18px !important;
+  font-weight:800 !important;
+}
+.member-block.intern-block .member-card.alumni-card .track{
+  display:block !important;
+  color:#1B5FAE !important;
+  font-size:14px !important;
+  font-weight:700 !important;
+  margin:0 !important;
+}
+@media (max-width:900px){
+  .member-block.intern-block .member-grid{
+    grid-template-columns:1fr !important;
+  }
+}
