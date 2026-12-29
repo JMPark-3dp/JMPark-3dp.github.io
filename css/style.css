@@ -6323,3 +6323,26 @@ footer{
     grid-template-columns:1fr !important;
   }
 }
+
+
+/* Intern cards match the current Alumni cards exactly (layout and dimensions). */
+#member-page .member-block.intern-block .member-grid,
+#member-page .member-block.alumni-block:not(.intern-block) .member-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+}
+#member-page .member-block.intern-block .member-card,
+#member-page .member-block.alumni-block:not(.intern-block) .member-card{
+  min-height:120px !important;
+  height:auto !important;
+  padding:24px 20px !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+}
+@media (max-width:900px){
+  #member-page .member-block.intern-block .member-grid,
+  #member-page .member-block.alumni-block:not(.intern-block) .member-grid{
+    grid-template-columns:1fr !important;
+  }
+}
